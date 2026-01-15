@@ -1,0 +1,80 @@
+<% layout('layouts/boilerplate') %>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="text-center mb-5">
+                <h1 class="display-4 text-primary">
+                    <i class="fas fa-heartbeat me-3"></i>
+                    Healthcare Management System
+                </h1>
+                <p class="lead">Choose your login type to access the system</p>
+            </div>
+            
+            <div class="row">
+                <!-- Doctor Login -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm hover-card">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <i class="fas fa-user-md fa-3x text-primary"></i>
+                            </div>
+                            <h5 class="card-title">Doctor Login</h5>
+                            <p class="card-text">Access your doctor dashboard, manage appointments, and view patient records.</p>
+                            <a href="/auth/login/doctor" class="btn btn-primary btn-lg w-100">
+                                <i class="fas fa-sign-in-alt me-2"></i>Login as Doctor
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Patient Login -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm hover-card">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <i class="fas fa-user-injured fa-3x text-success"></i>
+                            </div>
+                            <h5 class="card-title">Patient Login</h5>
+                            <p class="card-text">Book appointments, view medical history, and manage your health records.</p>
+                            <a href="/auth/login/patient" class="btn btn-success btn-lg w-100">
+                                <i class="fas fa-sign-in-alt me-2"></i>Login as Patient
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Admin Login -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm hover-card">
+                        <div class="card-body text-center">
+                            <div class="mb-3">
+                                <i class="fas fa-user-shield fa-3x text-warning"></i>
+                            </div>
+                            <h5 class="card-title">Admin Login</h5>
+                            <p class="card-text">Manage system users, view reports, and configure system settings.</p>
+                            <a href="/auth/login/admin" class="btn btn-warning btn-lg w-100">
+                                <i class="fas fa-sign-in-alt me-2"></i>Login as Admin
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <p>Don't have an account? <a href="/auth/register" class="text-decoration-none">Register here</a></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.hover-card {
+    transition: transform 0.3s ease-in-out;
+}
+
+.hover-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15) !important;
+}
+</style>
